@@ -1,8 +1,8 @@
 cask "ultramu" do
   arch arm: "arm64"
 
-  version "0.2.0"
-  sha256 "195f9d4e9401464c3fada5f249c35eb6d0ce4b69a011091ebf463dcb0e4f557e"
+  version "0.2.1"
+  sha256 "0f272384ab0f5890d7e5ccd55d1a9d6ee2b910dfe571e35886e100e7c1a74c02"
 
   url "https://github.com/academica-sh/ultramu/releases/download/v#{version}/UltraMu-#{arch}.dmg"
   name "UltraMu"
