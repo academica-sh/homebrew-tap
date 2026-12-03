@@ -1,13 +1,13 @@
 class Ultramu < Formula
-  desc "UltraKernel hardware-matched local runner for Inkling 2 Mini μLTRA"
-  homepage "https://ultra.mu"
-  version "0.2.2"
+  desc "UltraKernel 1.1 hardware-matched local runner for Inkling 2 Mini μLTRA"
+  homepage "https://academica.sh/ultrakernel"
+  version "1.1.0"
   license "Proprietary"
 
   on_macos do
     on_arm do
       url "https://github.com/academica-sh/ultramu/releases/download/v#{version}/ultramu-darwin-arm64.tar.gz"
-      sha256 "ef26c396151d6d12a37482adcea0abcc6bd6c7b831c7f65ecc3b6d60f90c649f"
+      sha256 "5ae5fd9f4f2b1ca66a2fa3a39ad192a6b7da21798f6871f7b46d6ac2721c954c"
     end
   end
 
